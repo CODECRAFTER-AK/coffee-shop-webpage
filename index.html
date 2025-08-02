@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>cofee shop</title>
+	<link rel="stylesheet" href="stylesheet.css">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:wght@400&family=Playfair+Display:wght@600&display=swap&family=Pacifico&family=Great Vibes&family=Nunito"
+		rel="stylesheet">
+
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			background-color: #FFF8F0;
+		}
+
+		.navbar {
+			width: 100%;
+			padding: 1em 6em;
+			background-color: #4B2E2B;
+			color: aliceblue;
+			position: fixed;
+			height: 50px
+		}
+
+		.container {
+			width: 100%;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			color: #FFF8F0;
+			font-size: 20px;
+			font-family: Nunito;
+			font-weight: 600;
+
+		}
+
+		.logo-section {
+			font-size: 22px;
+			font-family: great vibes;
+			font-weight: 600;
+		}
+
+
+		.navbar-menu {
+			list-style: none;
+			display: flex;
+			justify-content: flex-end;
+			gap: 40px;
+		}
+
+		.nav-link {
+			text-decoration: none;
+			color: #FFF8F0;
+		}
+
+		.hero {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			grid-template-rows: 100vh;
+			grid-template-areas: "text image";
+			background: linear-gradient(360deg, #F3E5AB, #A47149);
+			color: #3e2c27;
+			font-weight: 500;
+		}
+
+		.coffee {
+			height: 600px;
+			width: 600px;
+			padding: 3em;
+		}
+
+		.text {
+			padding: 4em;
+			width: 500px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			font-weight: 400px;
+			font-size: 36px;
+			overflow: visible;
+			font-family: lobster;
+		}
+
+
+
+		.about {
+			padding: 2rem;
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr;
+			grid-template-rows: 325px 325px;
+			gap: 1em;
+			grid-template-areas:
+				"about-2 about-4"
+				"about-2 about-4";
+			color: #202019;
+		}
+
+		/*.about-3{
+	width: 700px;
+	border-radius: 30px;
+}*/
+
+		.about-2 {
+			width: 400px;
+			height: 700px;
+			border-radius: 30px;
+		}
+
+		.about-4 {
+			background: linear-gradient(180deg, #4B2E2B, #A47149, #F3E5AB);
+			padding: 50px;
+			width: 700px;
+			height: 700px;
+			border-radius: 30px;
+		}
+
+		.about-h1 {
+			font-size: 38px;
+			font-family: lobster;
+		}
+
+		.about-p {
+			font-size: 18px;
+			font-family: nunito;
+			font-weight: 700
+		}
+
+		.menu {
+			height: 600px;
+			width: 800px;
+			border-radius: 30px;
+			transition: transform ease-in-out 1s;
+		}
+
+		.menu:hover {
+			transform: scale(1.1)
+		}
+
+		#menu {
+			background: linear-gradient(135deg, #F3E5AB, #FFF8F0);
+			padding: 1em;
+			border-radius: 30px;
+			margin: 35px;
+			color: #151515;
+		}
+
+		.menu-h1 {
+			font-size: 36px;
+			font-family: lobster;
+		}
+
+		.menu-page {
+			display: flex;
+			justify-content: center;
+			text-align: center;
+			padding: 4em;
+		}
+
+		#gallery {
+			padding: 1em;
+			background: linear-gradient(135deg, #F3E5AB, #3e2c27, #151515, #A47149);
+			border-radius: 30px;
+			margin: 2em;
+		}
+
+		.galtxt {
+			font-family: pacifico;
+			font-size: 36px
+		}
+
+		.gallery {
+			display: grid;
+			grid-template-columns: 500px 300px 300px;
+			grid-template-rows: 300px 300px 300px;
+			gap: 0.5em;
+			grid-template-areas:
+				"box-1 box-2 box-3"
+				"box-4 box-4 box-3"
+				"box-5 box-5 box-6"
+			;
+
+
+		}
+
+		.cafe-table {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 300px;
+			width: 500px;
+			padding: 10px;
+			border-radius: 30px;
+
+		}
+
+		.icecream {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 300px;
+			width: 300px;
+			padding: 10px;
+			border-radius: 30px;
+
+		}
+
+		.coldcoffee {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 600px;
+			width: 300px;
+			padding: 10px;
+			border-radius: 30px;
+		}
+
+		.image {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 300px;
+			width: 800px;
+			padding: 10px;
+			border-radius: 30px;
+		}
+
+		.coffee-man {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 300px;
+			width: 650px;
+			padding: 10px;
+			border-radius: 30px;
+		}
+
+		.dessert {
+			background: linear-gradient(135deg, rgb(232, 194, 97), #FFF8F0, #4B2E2B);
+			height: 300px;
+			width: 300px;
+			padding: 10px;
+			border-radius: 30px;
+		}
+
+		#contact {
+			background-color: rgb(149, 205, 80);
+			margin: 2em;
+			padding: 2em;
+			border-radius: 30px;
+		}
+
+		.contact-h1 {
+			font-size: 36px;
+			font-family: pacifico;
+			padding: 1em;
+		}
+
+		.contact-us {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+			font-family: nunito;
+			font-size: 24px;
+			font-weight: 800;
+		}
+
+		.phone {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+		}
+
+		.gmail {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+		}
+
+		.insta {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+		}
+
+		.facebook {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+		}
+
+		.youtube {
+			display: flex;
+			justify-content: space-between;
+			text-align: center;
+		}
+
+
+
+		.phone-img {
+			height: 50px;
+		}
+
+		.gmail-img {
+			height: 50px;
+		}
+
+		.insta-img {
+			height: 50px;
+		}
+
+		.facebook-img {
+			height: 50px;
+		}
+
+		.youtube-img {
+			height: 50px;
+		}
+
+		.timing {
+			padding: 2em;
+		}
+
+		.timing-txt {
+
+			font-size: 38px;
+			font-family: lobster;
+		}
+
+		.timing-txt-1,
+		.timing-txt-2 {
+			font-size: 38px;
+			font-family: nunito;
+		}
+	</style>
+
+</head>
+
+<body>
+	<nav class="navbar">
+		<div class="container">
+			<span class="logo-section">Caffino Cafe</span>
+			<ul class="navbar-menu">
+				<li><a class="nav-link" href="#home">Home</a></li>
+				<li><a class="nav-link" href="#about-us">About Us</a></li>
+				<li><a class="nav-link" href="#menu">Menu</a></li>
+				<li><a class="nav-link" href="#gallery">Gallery</a></li>
+				<li><a class="nav-link" href="#contact">Contact</a></li>
+			</ul>
+		</div>
+	</nav>
+
+	<section id="home">
+		<div class="hero">
+			<div class="text" style="grid-area: text">
+				<h1>Sip Slowly. Stay Longer. Feel at Home.</h1>
+			</div>
+			<div class="image-section" style="grid-area: image">
+				<img src="photos/cofee.png" alt="coffee" class="coffee">
+			</div>
+		</div>
+	</section>
+
+	<section id="about-us">
+		<div class="about">
+			<div class="image2" style="grid-area: about-2">
+				<img src="photos/about-1.png" class="about-2">
+			</div>
+			<!--<div class="image3"  style="grid-area: about-3">
+				<img src="photos/about-3.png" class="about-3">
+			</div>-->
+			<div class="about-4" style="grid-area: about-4">
+				<h1 class="about-h1">☕ About Us</h1>
+				<br>
+				<p class="about-p">At Caffino, we believe a cup of coffee is more than just a caffeine fix it’s an
+					invitation to pause, breathe, and connect. Our story began with a simple desire: to create a space
+					where the pace slows down and every sip matters. We imagined a café that wasn't just about serving
+					drinks, but about curating experiences. From the rustic aroma of freshly ground beans to the hum of
+					conversation in a cozy corner, everything at Caffino is designed to make you feel present, welcome,
+					and inspired.<br>
+
+					We source only premium-quality beans, grown ethically by farmers who care deeply about the land they
+					cultivate. Each batch is roasted to bring out its distinct character smooth, bold, or delicately
+					floral and brewed with methods that honor both tradition and innovation. Whether it’s a handcrafted
+					espresso, a creamy cappuccino, or a slow-brewed pour-over, we take pride in turning simple
+					ingredients into something truly special.<br>
+
+					But great coffee is only part of our purpose. At Caffino, we value connection between people,
+					stories, and ideas. We’ve created a space where freelancers brainstorm over flat whites, friends
+					gather for long catch-ups, and new relationships begin with a shared table and a smile. We regularly
+					host local musicians, writers, and artists, turning our café into a living canvas of community
+					expression.<br>
+
+					Every time you visit Caffino, we want you to feel like you're walking into a familiar ritual one
+					that brings comfort, flavor, and a sense of belonging. We’re here to serve not just your favorite
+					cup, but your quiet moments, busy mornings, and late afternoon conversations.<br>
+
+				</p>
+			</div>
+
+		</div>
+	</section>
+
+	<section id="menu">
+		<h1 class="menu-h1">📋 Caffino Cravings</h1>
+		<div class="menu-page">
+			<img src="photos/menu.png" alt="menu" class="menu">
+		</div>
+	</section>
+
+	<section id="gallery">
+		<h1 class="galtxt">✨ Inside Caffino</h1>
+		<div class="gallery">
+			<div style="grid-area: box-1">
+				<img src="photos/cafetable.png" alt="cafetable" class="cafe-table">
+			</div>
+			<div style="grid-area: box-2">
+				<img src="photos/gallery-1.png" alt="icecream" class="icecream">
+			</div>
+			<div style="grid-area: box-3">
+				<img src="photos/coldcoffee.png" alt="coldcoffee" class="coldcoffee">
+			</div>
+			<div style="grid-area: box-4">
+				<img src="photos/about-3.png" alt="about-3" class="image">
+			</div>
+			<div style="grid-area: box-5">
+				<img src="photos/cofee-man.png" alt="man" class="coffee-man">
+			</div>
+			<div style="grid-area: box-6">
+				<img src="photos/dessert.png" alt="dessert" class="dessert">
+			</div>
+		</div>
+	</section>
+	<section id="contact">
+		<h1 class="contact-h1">Reach Out to Caffino</h1>
+		<div class="contact-us">
+			<div class="phone">
+				<img src="photos/viber.png" alt="phone" class="phone-img">
+				<h1 class="phonetxt">Phone</h1>
+			</div>
+			<div class="gmail">
+				<img src="photos/gmail.png" alt="gmail" class="gmail-img">
+				<h1 class="email-txt">Mail Us</h1>
+			</div>
+			<div class="insta">
+				<img src="photos/—Pngtree—instagram social flat silhouette icons_8704819.png" alt="insta"
+					class="insta-img">
+				<h1 class="insta-txt">Instagram</h1>
+			</div>
+			<div class="facebook">
+				<img src="photos/facebook-logo.png" alt="facebook" class="facebook-img">
+				<h1 class="facebook-txt">Facebook</h1>
+			</div>
+			<div class="youtube">
+				<img src="photos/youtube.png" alt="youtube" class="youtube-img">
+				<h1 class="youtube-txt">youtube</h1>
+			</div>
+		</div>
+		<div class="timing">
+			<h1 class="timing-txt">Opening Hours</h1><br>
+			<h1 class="timing-txt-1">Mon–Fri: 8 AM – 8 PM </h1><br>
+			<h1 class="timing-txt-2">Sat–Sun: 9 AM – 10 PM</h1><br>
+		</div>
+	</section>
+</body>
+
+</html>
