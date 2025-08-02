@@ -2,6 +2,8 @@
 
 Welcome to Caffino, a modern café website concept featuring a clean design, responsive layout, and elegant use of typography and color.
 
+For a good user experience please use this in desktop or laptop
+
 🔗 Live Preview
 
 you can visit our website online on: https://caffino.netlify.app/
