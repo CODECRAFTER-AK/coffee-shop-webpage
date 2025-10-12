@@ -329,6 +329,233 @@
 			font-size: 38px;
 			font-family: nunito;
 		}
+
+		/* Mobile Styles - Add this at the end of your existing CSS */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.8em 1em;
+        height: auto;
+    }
+
+    .container {
+        font-size: 14px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo-section {
+        font-size: 18px;
+    }
+
+    .navbar-menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        grid-template-areas: 
+            "text"
+            "image";
+        padding-top: 70px;
+    }
+
+    .text {
+        padding: 1em;
+        width: 100%;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .coffee {
+        height: 300px;
+        width: 300px;
+        padding: 1em;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        grid-template-areas: 
+            "about-2"
+            "about-4";
+        gap: 1em;
+        padding: 1rem;
+    }
+
+    .about-2 {
+        width: 100%;
+        height: auto;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .about-4 {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .about-h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .about-p {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .menu {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+    #menu {
+        margin: 15px;
+        padding: 0.5em;
+    }
+
+    .menu-h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .menu-page {
+        padding: 1em;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "box-1"
+            "box-2"
+            "box-3"
+            "box-4"
+            "box-5"
+            "box-6";
+        gap: 1em;
+    }
+
+    .cafe-table,
+    .icecream,
+    .coldcoffee,
+    .image,
+    .coffee-man,
+    .dessert {
+        width: 100%;
+        height: 250px;
+    }
+
+    .coldcoffee {
+        height: 250px;
+    }
+
+    .galtxt {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    #gallery {
+        margin: 1em;
+        padding: 0.5em;
+    }
+
+    #contact {
+        margin: 1em;
+        padding: 1em;
+    }
+
+    .contact-h1 {
+        font-size: 28px;
+        padding: 0.5em 0;
+        text-align: center;
+    }
+
+    .contact-us {
+        flex-direction: column;
+        gap: 1em;
+        font-size: 18px;
+    }
+
+    .phone,
+    .gmail,
+    .insta,
+    .facebook,
+    .youtube {
+        justify-content: center;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .phone-img,
+    .gmail-img,
+    .insta-img,
+    .facebook-img,
+    .youtube-img {
+        height: 35px;
+    }
+
+    .timing {
+        padding: 1em;
+    }
+
+    .timing-txt {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .timing-txt-1,
+    .timing-txt-2 {
+        font-size: 20px;
+        text-align: center;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .navbar-menu {
+        gap: 10px;
+    }
+    
+    .nav-link {
+        font-size: 12px;
+    }
+    
+    .text {
+        font-size: 20px;
+    }
+    
+    .coffee {
+        height: 250px;
+        width: 250px;
+    }
+    
+    .about-h1,
+    .menu-h1,
+    .galtxt,
+    .contact-h1,
+    .timing-txt {
+        font-size: 24px;
+    }
+    
+    .about-p {
+        font-size: 12px;
+    }
+    
+    .cafe-table,
+    .icecream,
+    .coldcoffee,
+    .image,
+    .coffee-man,
+    .dessert {
+        height: 200px;
+    }
+}
 	</style>
 
 </head>
@@ -460,5 +687,6 @@
 		</div>
 	</section>
 </body>
+
 
 </html>
